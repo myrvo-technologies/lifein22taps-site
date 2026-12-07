@@ -41,7 +41,7 @@
   </header>
   <main class="narrow policy" style="padding:30px 0 60px">
     <h1 style="font-size:40px;line-height:1.1;letter-spacing:-.8px;margin:0 0 6px;color:var(--blue-deep)">Privacy policy</h1>
-    <p class="muted">Last updated 20 October 2026</p>
+    <p class="muted">Last updated 7 December 2026</p>
 
   <p class="lede">Life in 22 Taps does not collect your data by itself. There is no account, no
   sign-up, no analytics and no tracking. Everything the app knows about you stays on your phone.</p>
@@ -62,12 +62,15 @@
   their names, icons and package names. This is the same list your phone already shows in its own
   app drawer. It is read while the app is open, used to draw the screen, and never sent anywhere
   unless you choose to email it to us (see <a href="#email">What you choose to send us</a>).</p>
-  <p><strong>Nothing is requested when you install the app.</strong> It cannot read your contacts,
-  messages, photos, location, camera or microphone, because it never asks for access to them.</p>
+  <p><strong>Nothing is requested when you install the app.</strong> It cannot read your contacts
+  list, messages, photos, location, camera or microphone, because it never asks for access to them.
+  The one exception you control: if you add someone to <strong>Your people</strong>, Android’s own
+  contact picker gives the app that one person’s name and number, and nothing else (see below).</p>
   <p>Two optional features ask Android for a specific access, and only at the moment you switch
   them on yourself: <strong>notification dots</strong> and <strong>the forgotten-apps list</strong>.
   Both are described below, both are off until you turn them on, and either can be withdrawn at any
-  time in Android’s own settings.</p>
+  time in Android’s own settings. Three more, <strong>voice search</strong>, <strong>Your
+  people</strong> and <strong>Search the web</strong>, need no access at all (see below).</p>
 
   <h2>Notification dots (optional, off by default)</h2>
   <p>If you switch on notification dots in settings, Android will ask you to grant
@@ -84,6 +87,45 @@
   <p>If you never switch dots on, Android never grants the access and none of this happens. You can
   switch dots off in the app, and remove the access completely in Android’s own settings, at
   any time.</p>
+
+  <h2>Voice search (optional)</h2>
+  <p>From version 1.6 the main screen has a 🎤 button. When you tap it, Life in 22 Taps hands over
+  to your phone’s own voice typing, usually Google’s. That service listens, works out the words
+  (which may mean sending what you say to Google) and passes the words back. Its handling of your
+  voice is covered by its provider’s privacy policy; for Google, that is
+  <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+  <ul>
+    <li>Life in 22 Taps never records or hears the audio, and has no microphone permission.</li>
+    <li>It receives only the written words and uses them as a search, exactly as if you had typed them.</li>
+    <li>It keeps nothing and sends nothing anywhere. The app has no internet access.</li>
+    <li>Nothing happens unless you tap the 🎤, and you can hide the button in settings
+    (Look &amp; feel, Voice search button).</li>
+  </ul>
+
+  <h2>Your people (optional)</h2>
+  <p>From version 1.7 you can add up to six people to the top of the Chat &amp; calls tile, with a
+  Call and a WhatsApp button for each. You choose each one in Android’s own contact picker, which
+  gives Life in 22 Taps only that person’s name and phone number, once, or you type a name and
+  number yourself. You can also type a second number for WhatsApp.</p>
+  <ul>
+    <li>The app has no contacts permission and never reads, copies or uploads your contact list.</li>
+    <li>The names and numbers you choose are kept on your phone only, in the app’s own settings, and
+    are included in a backup file only if you make one.</li>
+    <li><strong>Call</strong> opens your phone’s own dialler with the number filled in. The app has
+    no permission to make calls itself; you press the dialler’s call button.</li>
+    <li><strong>WhatsApp</strong> opens a chat with that number in WhatsApp, which works as it
+    normally does under WhatsApp’s own privacy policy.</li>
+    <li>If the Chat &amp; calls tile is locked, your people are left out of search too.</li>
+    <li>Remove anyone at any time: tap their name, then Remove. Uninstalling the app removes them all.</li>
+  </ul>
+
+  <h2>Search the web (optional)</h2>
+  <p>From version 1.7 the last line of search results offers “Search the web for …”. If you tap it,
+  Life in 22 Taps hands your words to your phone’s own search app, usually Google, or to your
+  browser. That app runs the search under its own privacy policy; for Google, that is
+  <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Life in 22 Taps
+  itself sends nothing: it has no internet access. Nothing happens unless you tap the line, and you
+  can hide it in settings (Look &amp; feel, Search the web).</p>
 
   <h2>The login</h2>
   <p>When you open Life in 22 Taps as a normal app on a phone with a screen lock, it asks for your
@@ -102,13 +144,15 @@
     <tr><td>Apps you have moved to a different tile</td><td>On your phone only</td></tr>
     <tr><td>Locked tiles and your Parent PIN</td><td>On your phone only. The PIN itself is never stored; the verifier uses a salted, deliberately slow PBKDF2 hash.</td></tr>
     <tr><td>Your colour choice, offers country, tile transparency, and whether the Offers tile is shown</td><td>On your phone only</td></tr>
+    <tr><td>Your people: the names and phone numbers you chose</td><td>On your phone only</td></tr>
   </table>
   <p>None of this is transmitted. Uninstalling the app removes all of it.</p>
 
   <h2>Backups you create</h2>
   <p>The app can save your settings to a file that you choose the location for. That file is yours:
   we never see it, and it goes wherever you put it. The backup includes favourites, layout,
-  manual app moves and locked-tile choices, but deliberately excludes the Parent PIN verifier.
+  manual app moves, locked-tile choices and Your people (names and numbers), but deliberately
+  excludes the Parent PIN verifier.
   After restoring locked tiles on a new phone, you create a fresh Parent PIN. If you save the
   backup to a cloud service, that service's own privacy policy applies to it.</p>
 
