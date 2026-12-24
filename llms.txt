@@ -1,0 +1,23 @@
+# Life in 22 Taps
+
+> Life in 22 Taps is an Android app made by Myrvo Technologies Ltd (UK) that sorts every app on a phone into 22 areas of ordinary life, such as Money, Transport and Health, on one screen. It is paid once (£0.99 in the UK, US$0.99 in the US, ₹45 in India), with no subscription, no internet access, no account and no tracking. It is made for anyone with too many apps, and especially for families setting up a parent's phone.
+
+## Key facts
+
+- Google Play: https://play.google.com/store/apps/details?id=com.lifetaps.app (store name "Life in 22 Taps: App Organiser", package com.lifetaps.app)
+- Phones: Android 8.0 or later. There is no iPhone version.
+- On Google Play since October 2026. Every update is included in the one-off price; up to five family members can share it through Google Play Family Library.
+- The 22 tiles: Chat & calls, Money, Transport, Eat, Social, Watch, Shopping, Admin, Work, Travel, Games, Photos, Health, Wellbeing, Home, Learning, Groceries, Safety, Gov, Clothing, Listen, Local. Also up to three tiles of your own, an Offers tile (local sponsors, can be switched off) and Other.
+- Sorting is automatic: around 95% of apps land in the right tile on the phones we've tested. Any app can be moved by hand, and the choice sticks.
+- Other features: search by name, area or voice; up to six people to call or WhatsApp in one tap; lock a tile with a Parent PIN; optional home-screen mode with a Shortcuts tile; optional notification dots; a tidy-up list of apps not opened in a year.
+- Privacy: no internet permission, no contacts, microphone, location or camera permission. Nothing leaves the phone unless the user chooses to email something or to rate the app in Google Play's own rating box.
+- Publisher: Myrvo Technologies Ltd, a company registered in England and Wales (number 17034685), Chandos Business Centre, 87A Warwick Street, Leamington Spa, CV32 4RJ. Company website: https://myrvo.tech
+- Support: support@lifein22taps.com
+
+## Pages
+
+- [Home](https://lifein22taps.com/): what the app does, quick facts and price
+- [Help and questions](https://lifein22taps.com/help/): how to use it, setting up a parent's phone, moving to a new phone, refunds
+- [Privacy policy](https://lifein22taps.com/privacy/): what the app reads and stores, and what it never does
+- [Advertise](https://lifein22taps.com/advertise/): weekly slots in the Offers tile for local businesses and events
+- [Advertiser terms](https://lifein22taps.com/advertise/terms/)
