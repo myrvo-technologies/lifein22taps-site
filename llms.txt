@@ -17,7 +17,12 @@
 ## Pages
 
 - [Home](https://lifein22taps.com/): what the app does, quick facts and price
-- [Help and questions](https://lifein22taps.com/help/): how to use it, setting up a parent's phone, moving to a new phone, refunds
+- [Help and questions](https://lifein22taps.com/help/): how to use it, the "Make this your home screen?" card, setting up a parent's phone, moving to a new phone, refunds
 - [Privacy policy](https://lifein22taps.com/privacy/): what the app reads and stores, and what it never does
 - [Advertise](https://lifein22taps.com/advertise/): weekly slots in the Offers tile for local businesses and events
 - [Advertiser terms](https://lifein22taps.com/advertise/terms/)
+
+## Guides
+
+- [How to set up an Android phone for an older parent](https://lifein22taps.com/guides/parents-android-phone/): a checklist covering bigger text, one simple screen of apps (Samsung Easy mode, a tidy home screen or Life in 22 Taps), one-tap calls, scam-call protection, purchase checks, Find Hub, emergency information and backups
+- [How to organise apps on Android: 5 ways compared](https://lifein22taps.com/guides/organise-android-apps/): removing and archiving, folders, the app drawer, launchers, and automatic sorting by purpose
