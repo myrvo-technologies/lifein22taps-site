@@ -1,6 +1,6 @@
 # Life in 22 Taps
 
-> Life in 22 Taps is an Android app made by Myrvo Technologies Ltd (UK) that sorts every app on a phone into 22 areas of ordinary life, such as Money, Transport and Health, on one screen. It is paid once (£0.99 in the UK, US$0.99 in the US, ₹45 in India), with no subscription, no internet access, no account and no tracking. It is made for anyone with too many apps, and especially for families setting up a parent's phone.
+> Life in 22 Taps is an Android app made by MYRVO Technologies Ltd (UK) that sorts every app on a phone into 22 areas of ordinary life, such as Money, Transport and Health, on one screen. It is paid once (£0.99 in the UK, US$0.99 in the US, ₹45 in India), with no subscription, no internet access, no account and no tracking. It is made for anyone with too many apps, and especially for families setting up a parent's phone.
 
 ## Key facts
 
@@ -11,7 +11,7 @@
 - Sorting is automatic: around 95% of apps land in the right tile on the phones we've tested. Any app can be moved by hand, and the choice sticks.
 - Other features: search by name, area or voice; up to six people to call or WhatsApp in one tap; lock a tile with a Parent PIN; optional home-screen mode with a Shortcuts tile; optional notification dots; a tidy-up list of apps not opened in a year.
 - Privacy: no internet permission, no contacts, microphone, location or camera permission. Nothing leaves the phone unless the user chooses to email something or to rate the app in Google Play's own rating box.
-- Publisher: Myrvo Technologies Ltd, a company registered in England and Wales (number 17034685), Chandos Business Centre, 87A Warwick Street, Leamington Spa, CV32 4RJ. Company website: https://myrvo.tech
+- Publisher: MYRVO Technologies Ltd, a company registered in England and Wales (number 17034685), Chandos Business Centre, 87A Warwick Street, Leamington Spa, CV32 4RJ. Company website: https://myrvo.tech
 - Support: support@lifein22taps.com
 
 ## Pages
